@@ -23,3 +23,6 @@ yarn-error.log*
 .idea/
 .eslintcache
 .vscode/
+
+# Firebase debug logs
+firebase-debug*.log
